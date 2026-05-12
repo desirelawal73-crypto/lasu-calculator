@@ -48,6 +48,9 @@ function App() {
       fontFamily: "Arial",
       padding: "20px"
     }}>
+      <h1 style={{color:"red", textAlign:"center"}}>
+  NEW VERSION LIVE 🚀
+</h1>
       {/* HERO SECTION */}
 <div style={{ textAlign: "center", marginBottom: "20px" }}>
   <h1 style={{ fontSize: "26px", marginBottom: "6px" }}>
